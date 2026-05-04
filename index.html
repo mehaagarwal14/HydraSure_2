@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HydraSure - Coming Soon</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Custom Brand Colors -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#0EA5E9',
+            secondary: '#0284C7',
+            accent: '#22D3EE'
+          }
+        }
+      }
+    }
+  </script>
+</head>
+
+<body class="bg-white text-gray-800 font-sans">
+
+  <!-- Hero Section -->
+  <section class="min-h-screen flex flex-col justify-center items-center text-center px-6 bg-gradient-to-r from-primary to-secondary text-white">
+    
+    <!-- Logo -->
+    <div class="flex items-center gap-3 mb-6">
+      <svg width="50" height="50" viewBox="0 0 24 24" fill="white">
+        <path d="M12 2C12 2 5 10 5 15a7 7 0 0014 0c0-5-7-13-7-13z"/>
+      </svg>
+      <h1 class="text-3xl md:text-5xl font-bold tracking-wide">HydraSure</h1>
+    </div>
+
+    <!-- Updated Tagline -->
+    <p class="text-lg md:text-xl max-w-xl mb-6">
+      Gentle protection in every sip
+    </p>
+
+    <p class="mb-8 text-sm md:text-base max-w-md opacity-90">
+      A smart, portable water purifying bottle built for hikers and trekkers.
+    </p>
+
+    <!-- Email Subscription -->
+    <div class="w-full max-w-md">
+      <form class="flex flex-col sm:flex-row gap-3">
+        <input 
+          type="email" 
+          placeholder="Enter your email" 
+          class="w-full px-4 py-3 rounded-lg text-gray-800 focus:outline-none shadow"
+          required
+        >
+        <button 
+          class="bg-black text-white px-6 py-3 rounded-lg hover:bg-gray-800 transition font-medium">
+          Notify Me
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Our Story -->
+  <section class="py-20 px-6 max-w-4xl mx-auto text-center">
+    <h2 class="text-3xl font-bold mb-6 text-secondary">Our Story</h2>
+    <p class="text-lg leading-relaxed text-gray-700">
+      I am Meha Agarwal, a Class 10 student from New Horizon Gurukul, Bengaluru. 
+      HydraSure was created to solve a real problem — access to clean drinking water 
+      during outdoor adventures. By combining portability with advanced UV purification, 
+      HydraSure ensures you never have to compromise on safety, no matter where you are.
+    </p>
+  </section>
+
+  <!-- How It Works -->
+  <section class="bg-gray-50 py-20 px-6">
+    <div class="max-w-5xl mx-auto text-center">
+      <h2 class="text-3xl font-bold mb-12 text-secondary">How It Works</h2>
+
+      <div class="grid md:grid-cols-3 gap-8">
+
+        <div class="p-6 bg-white rounded-2xl shadow-md hover:shadow-lg transition">
+          <h3 class="font-semibold text-xl mb-3 text-primary">UV Filtration</h3>
+          <p class="text-gray-600">
+            Eliminates harmful bacteria and unsafe particles using advanced UV technology.
+          </p>
+        </div>
+
+        <div class="p-6 bg-white rounded-2xl shadow-md hover:shadow-lg transition">
+          <h3 class="font-semibold text-xl mb-3 text-primary">Battery Powered</h3>
+          <p class="text-gray-600">
+            Operates on replaceable batteries, perfect for long journeys without charging.
+          </p>
+        </div>
+
+        <div class="p-6 bg-white rounded-2xl shadow-md hover:shadow-lg transition">
+          <h3 class="font-semibold text-xl mb-3 text-primary">Replaceable Filter</h3>
+          <p class="text-gray-600">
+            Easy-to-change filter system ensures long-term usability and clean water every time.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="py-20 px-6 text-center">
+    <h2 class="text-3xl font-bold mb-6 text-secondary">Get in Touch</h2>
+
+    <!-- Updated Contact Text -->
+    <p class="mb-6 text-gray-600">Have questions or want to preorder?</p>
+
+    <a 
+      href="mailto:mehaagarwal04@gmail.com"
+      class="bg-primary text-white px-8 py-3 rounded-lg hover:bg-secondary transition font-medium shadow">
+      Contact Us
+    </a>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-center py-6 text-sm text-gray-400">
+    © 2026 HydraSure. Designed with purpose.
+  </footer>
+
+</body>
+</html>
